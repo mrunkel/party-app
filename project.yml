@@ -1,0 +1,33 @@
+name: PartyTV
+options:
+  bundleIdPrefix: de.runkel
+  deploymentTarget:
+    tvOS: "18.0"
+configFiles:
+  Debug: Party.xcconfig
+  Release: Party.xcconfig
+targets:
+  PartyTV:
+    type: application
+    platform: tvOS
+    sources: [Sources]
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "3"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Party
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Dark
+        NSAppleMusicUsageDescription: Plays the songs your guests add to the party queue.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        PartyServerURL: $(PARTY_SCHEME)://$(PARTY_HOST)
+        PartyTVToken: $(PARTY_TV_TOKEN)

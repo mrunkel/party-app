@@ -1,0 +1,321 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20AC91672A1CE1DEC0C0C7C6 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFEB22E200CB957C8BBEFFF8 /* RootView.swift */; };
+		3216EE095ADF7397CCEC7AD0 /* Slideshow.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFA1D91E19E5C639F92269C6 /* Slideshow.swift */; };
+		32FC5E024F0F63663288A6F3 /* FireworksScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3919804EB7A07EBEB3B4C95F /* FireworksScene.swift */; };
+		864FC64979632CC057C2AA5D /* MusicController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F22D5E781DDCF36B27B38A /* MusicController.swift */; };
+		9B3CDC318AE69F10C4CDCD85 /* PartyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5150AD9995BD775E142AE5C /* PartyStore.swift */; };
+		A66E2299EA7497BB7A6FE9CC /* PartyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA5D7B256F24EEB6AA1C0909 /* PartyApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3919804EB7A07EBEB3B4C95F /* FireworksScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FireworksScene.swift; sourceTree = "<group>"; };
+		53F22D5E781DDCF36B27B38A /* MusicController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicController.swift; sourceTree = "<group>"; };
+		BA5D7B256F24EEB6AA1C0909 /* PartyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyApp.swift; sourceTree = "<group>"; };
+		BFEB22E200CB957C8BBEFFF8 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E5150AD9995BD775E142AE5C /* PartyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyStore.swift; sourceTree = "<group>"; };
+		E62E38E7962C0337B7CA0D1E /* Party.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Party.xcconfig; sourceTree = "<group>"; };
+		EFA1D91E19E5C639F92269C6 /* Slideshow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Slideshow.swift; sourceTree = "<group>"; };
+		FC7D51AC04C7927983024654 /* PartyTV.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PartyTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		85D0DBFB41AFD798D6147720 /* tv */ = {
+			isa = PBXGroup;
+			children = (
+				E62E38E7962C0337B7CA0D1E /* Party.xcconfig */,
+			);
+			name = tv;
+			path = .;
+			sourceTree = "<group>";
+		};
+		9A78819186802D3F304FD6F5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FC7D51AC04C7927983024654 /* PartyTV.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B16BDBD8F8097F46A9D0FD9E = {
+			isa = PBXGroup;
+			children = (
+				C9E759BE4710912028410060 /* Sources */,
+				85D0DBFB41AFD798D6147720 /* tv */,
+				9A78819186802D3F304FD6F5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C9E759BE4710912028410060 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				3919804EB7A07EBEB3B4C95F /* FireworksScene.swift */,
+				53F22D5E781DDCF36B27B38A /* MusicController.swift */,
+				BA5D7B256F24EEB6AA1C0909 /* PartyApp.swift */,
+				E5150AD9995BD775E142AE5C /* PartyStore.swift */,
+				BFEB22E200CB957C8BBEFFF8 /* RootView.swift */,
+				EFA1D91E19E5C639F92269C6 /* Slideshow.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		716643139C20CE2E06DE9041 /* PartyTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C98D416D5D568D3FF08D33FB /* Build configuration list for PBXNativeTarget "PartyTV" */;
+			buildPhases = (
+				12F097413B80490CBE029F0A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PartyTV;
+			packageProductDependencies = (
+			);
+			productName = PartyTV;
+			productReference = FC7D51AC04C7927983024654 /* PartyTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5A756807CCD9B8BD6D2E696B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					716643139C20CE2E06DE9041 = {
+						DevelopmentTeam = DRD95VD8JE;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B10319DF7BD3050107688976 /* Build configuration list for PBXProject "PartyTV" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B16BDBD8F8097F46A9D0FD9E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9A78819186802D3F304FD6F5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				716643139C20CE2E06DE9041 /* PartyTV */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		12F097413B80490CBE029F0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32FC5E024F0F63663288A6F3 /* FireworksScene.swift in Sources */,
+				864FC64979632CC057C2AA5D /* MusicController.swift in Sources */,
+				A66E2299EA7497BB7A6FE9CC /* PartyApp.swift in Sources */,
+				9B3CDC318AE69F10C4CDCD85 /* PartyStore.swift in Sources */,
+				20AC91672A1CE1DEC0C0C7C6 /* RootView.swift in Sources */,
+				3216EE095ADF7397CCEC7AD0 /* Slideshow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		22E51CBD5332B23B4714C4C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E62E38E7962C0337B7CA0D1E /* Party.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Debug;
+		};
+		33FC10425316B16A28846B46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = appletvos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		5BDD1755114FAEC5F746673C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = appletvos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		BC3543C8CD223BD1B410680B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E62E38E7962C0337B7CA0D1E /* Party.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B10319DF7BD3050107688976 /* Build configuration list for PBXProject "PartyTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E51CBD5332B23B4714C4C4 /* Debug */,
+				BC3543C8CD223BD1B410680B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C98D416D5D568D3FF08D33FB /* Build configuration list for PBXNativeTarget "PartyTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BDD1755114FAEC5F746673C /* Debug */,
+				33FC10425316B16A28846B46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5A756807CCD9B8BD6D2E696B /* Project object */;
+}
